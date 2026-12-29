@@ -1,9 +1,14 @@
 # EmotionalProsody.ai
 
-Machines that hear how you feel — emotional prosody AI: what it reads, where it helps (elder care, education, telemedicine, physical AI), and where it must stop. Single-page static site (`index.html`), styled to match elderlycare.io. Sister sites: [bateman.ai](https://www.bateman.ai), [lifein2030.ai](https://www.lifein2030.ai), [lifein2035.ai](https://lifein2035.ai), [elderlycare.io](https://www.elderlycare.io). affectiveprosody.ai should redirect here.
+A research site on emotional prosody: the science, the brain, cultures, health, voice AI, uses and the law. Nine static pages, no framework.
+
+## Editing
+- Text: `content/*.html` (line 1 is the title, line 2 the description, the rest is the page).
+- Sources: `tools/sources.py`. Cite with `[[key]]`. Each entry records whether the paper itself, an abstract, or a secondary summary was read.
+- Look and behaviour: `assets/site.css`, `assets/site.js` (the listening demo and the guessing test).
+- Build: `python3 tools/build.py`, then commit the generated pages at the repo root. Do not edit those by hand. The build stops if a citation has no source, a source is never cited, or an em dash appears.
+
+Every figure needs a source key. Label claims `{{solid}}`, `{{debated}}`, `{{early}}` or `{{view}}`.
 
 ## Publishing (GitHub Pages)
-1. Create repo `brucebateman/emotionalprosody`, push this folder to `main`.
-2. Settings → Pages → deploy from `main`, root. Custom domain `www.emotionalprosody.ai` (CNAME file included).
-3. GoDaddy DNS for emotionalprosody.ai: `www` CNAME → `brucebateman.github.io`; apex A records → GitHub Pages (185.199.108.153, .109.153, .110.153, .111.153). Enable Enforce HTTPS once the certificate issues.
-4. GoDaddy forwarding: affectiveprosody.ai (+ .com pair) → https://www.emotionalprosody.ai.
+Deploys from `main`, root. Custom domain `www.emotionalprosody.ai` (CNAME file). GoDaddy DNS: `www` CNAME to `brucebateman.github.io`; apex A records 185.199.108.153, .109.153, .110.153, .111.153. affectiveprosody.ai (and .com) forward to https://www.emotionalprosody.ai.
