@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>語音 AI 與情緒韻律：機器聽到了什麼 | EmotionalProsody.ai</title><meta name="description" content="語音情緒辨識如何運作、對自然語音有多準、語音語言模型為何依賴文字，以及合成語音如何表達感受。">
+<link rel="canonical" href="https://www.emotionalprosody.ai/zh/machines.html"><link rel="alternate" hreflang="en" href="https://www.emotionalprosody.ai/machines.html"><link rel="alternate" hreflang="zh-Hant" href="https://www.emotionalprosody.ai/zh/machines.html"><link rel="alternate" hreflang="ja" href="https://www.emotionalprosody.ai/ja/machines.html"><link rel="alternate" hreflang="x-default" href="https://www.emotionalprosody.ai/machines.html"><meta property="og:title" content="語音 AI 與情緒韻律：機器聽到了什麼 | EmotionalProsody.ai"><meta property="og:description" content="語音情緒辨識如何運作、對自然語音有多準、語音語言模型為何依賴文字，以及合成語音如何表達感受。"><meta property="og:url" content="https://www.emotionalprosody.ai/zh/machines.html"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a1038'/%3E%3Cpath d='M5 20C9 4 13 6 16 17S24 26 27 9' fill='none' stroke='%23ff7a5c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="in"><a class="logo" href="./">EmotionalProsody.ai</a><div class="langs" role="group" aria-label="語言"><a href="../machines.html" lang="en" hreflang="en">English</a><a href="../zh/machines.html" lang="zh-Hant" hreflang="zh-Hant" aria-current=true>繁體中文</a><a href="../ja/machines.html" lang="ja" hreflang="ja">日本語</a></div><nav aria-label="主選單"><a href="./">首頁</a><a href="science.html">科學</a><a href="brain.html">大腦</a><a href="cultures.html">文化</a><a href="health.html">健康</a><a href="machines.html" aria-current=page>機器</a><a href="uses.html">應用</a><a href="rules.html">法規</a><a href="sources.html">資料來源</a></nav></div></header>
+<main id="main">
+<div class="plum hero"><div class="in"><h1>許多語音模型在讀字，真正在聽的很少。</h1>
+<p>語音 AI 現在可以聽起來很溫暖。這不代表它聽見了你。當文字說一回事、聲音說另一回事，多數受測模型會相信文字。</p></div></div>
+
+<section><div class="in"><h2>判讀是怎麼做的</h2>
+<ol class="time"><li><b>收集</b>錄下語音，可能是演出的，也可能是自然的。</li><li><b>標記</b>請人說出他們聽到什麼。機器學到的是這些人的意見，不是說話者真正的感受。</li><li><b>學習</b>拿一個已經聽過大量語音的模型來微調。</li><li><b>評分</b>輸出一個類別，例如憤怒，或輸出激動與愉快的程度。</li></ol>
+<p>第二步是最弱的一環。大型自然語音資料集 MSP-Podcast 收錄 3,641 位說話者、共 409 小時，每段至少由五人評分。他們對主要情緒的一致程度是 0.41，量尺上 0 代表碰巧，1 代表完全一致。將近五分之一的段落沒有一致的標記。&NoBreak;<sup class="c">[<a href="sources.html#msp" title="Busso, C. et al. (2025). The MSP-Podcast corpus. arXiv 2509.09791 (preprint).">45</a>]</sup> <span class="ev solid">證據充分</span></p>
+<p>所以，當一個產品說它知道你的情緒，請問：它是用誰的意見訓練的？</p></div></section>
+
+<section class="soft"><div class="in"><h2>對自然語音有多準？</h2>
+<div class="two"><div><h3>說出情緒名稱</h3><p>在 2025 年一項使用真實播客語音的國際競賽中，一支前三名的隊伍在八種情緒上得到 0.431 的 macro-F1，滿分是 1。&NoBreak;<sup class="c">[<a href="sources.html#feng" title="Feng, T. et al. (2025). Developing a top-tier framework in naturalistic conditions challenge for categorized emotion prediction. Interspeech 2025.">48</a>]</sup> <span class="ev solid">證據充分</span></p><p>如果你看到高於 90% 的分數，請先確認測試語音是不是演出來的。</p></div>
+<div><h3>評估感受的程度</h3><p>模型在連續量尺上表現較好。冠軍系統在喚起度達 0.68，愉悅度 0.64，支配度 0.50，1 代表與評分者完全一致。&NoBreak;<sup class="c">[<a href="sources.html#task2" title="First and second placed system, Interspeech 2025 emotional attribute task (2025). arXiv 2506.10930 (preprint).">49</a>]</sup></p></div></div>
+<p>愉悅度長期以來最難。大型預訓練語音模型補上了大部分差距，部分原因是它們除了聲音，也抓到了文字。&NoBreak;<sup class="c">[<a href="sources.html#wagner" title="Wagner, J. et al. (2023). Dawn of the transformer era in speech emotion recognition: closing the valence gap. IEEE TPAMI, 45(9), 10745-10759.">46</a>]</sup> 競賽中最好的系統結合了語音與文字。&NoBreak;<sup class="c">[<a href="sources.html#naini" title="Naini, A. R. et al. (2025). The Interspeech 2025 challenge on speech emotion recognition in naturalistic conditions. Interspeech 2025.">47</a>]</sup> 這是好的工程。但也代表高分不能證明機器聽見了你的語氣。</p></div></section>
+
+<section><div class="in"><h2>會說話的 AI 模型，到底聽不聽得到語氣？</h2>
+<p>2026 年三個各自獨立的測試集說：聽到的不多，除非特別訓練過。<span class="ev early">初步證據</span></p>
+<figure><p class="ft">比較兩段話的說話方式</p>
+<div class="bar"><span>人類聆聽者</span><div class="t"><i style="width:79.2%"></i><span class="v" style="right:20.8%;padding-right:8px;color:light-dark(#fff,#220616)">79.2%</span></div></div>
+<div class="bar dim"><span>Gemini 2.5 Flash，最佳模型</span><div class="t"><i style="width:61.5%"></i><span class="v" style="left:61.5%">61.5%</span></div></div>
+<figcaption>5,175 組配對，涵蓋風格、語速、強調、年齡與性別。模型在語速上接近人類，在年齡上略勝人類，但平均落後很多。&NoBreak;<sup class="c">[<a href="sources.html#parapair" title="Jeon, J. et al. (2026). ParaPairAudioBench: paralinguistic pairwise audio benchmark for LALM-as-a-judge. Interspeech 2026.">52</a>]</sup></figcaption></figure>
+<figure><p class="ft">文字與聲音矛盾時的答對率</p>
+<div class="bar dim"><span>GPT-4o Audio</span><div class="t"><i style="width:8.6%"></i><span class="v" style="left:8.6%">8.6%</span></div></div>
+<div class="bar dim"><span>Gemini 2.5 Flash</span><div class="t"><i style="width:24.7%"></i><span class="v" style="left:24.7%">24.7%</span></div></div>
+<div class="bar dim"><span>Qwen2-Audio，原始版本</span><div class="t"><i style="width:14.8%"></i><span class="v" style="left:14.8%">14.9%</span></div></div>
+<div class="bar"><span>Qwen2-Audio，針對性訓練後</span><div class="t"><i style="width:72.3%"></i><span class="v" style="right:27.7%;padding-right:8px;color:light-dark(#fff,#220616)">72.3%</span></div></div>
+<figcaption>2,000 個刻意誤導的例子，例如年長的聲音說「我是小孩」。內容涵蓋十種聲音特徵，情緒是其中之一。&NoBreak;<sup class="c">[<a href="sources.html#vox" title="Pang, J., Chaubey, A. and Soleymani, M. (2026). Do audio LLMs listen or read? VoxParadox. arXiv 2605.27772 (preprint).">51</a>]</sup> 較新的模型可能表現更好。</figcaption></figure>
+<p>第三個評測 LISTEN 發現同樣的習慣。只有非語言聲音可聽時，最佳模型答對 22.7%。如果每題都回答最常見的答案，可得 32.6%。&NoBreak;<sup class="c">[<a href="sources.html#listen" title="Chen, J. et al. (2026). Do audio LLMs really LISTEN, or just transcribe? EACL 2026, 5848-5877.">50</a>]</sup></p>
+<p>但請看上圖最後一條。針對性訓練讓一個模型從 15% 進步到 72%。弱點是真的，而且看起來可以修正。</p></div></section>
+
+<section><div class="in"><h2>對每個人都一樣準嗎？</h2>
+<p>不是。2026 年對開放模型 Qwen2-Audio 的一項稽核發現，在四個英語測試集上，男女之間的準確度差距為 15 到 47 個百分點；在第五個測試集上，年齡差距為 16 個百分點，族裔差距為 8 個百分點。&NoBreak;<sup class="c">[<a href="sources.html#fairness" title="D&#x27;Asaro, F., Márquez Villacís, J. J., Bottino, A. and Rizzo, G. (2026). Multiclass fairness analysis of Qwen2-Audio in speech emotion recognition. EUSIPCO 2026.">53</a>]</sup> 較早一項研究的作者則發現，他們的模型對兩性群體整體公平，但對個別說話者並不公平。&NoBreak;<sup class="c">[<a href="sources.html#wagner" title="Wagner, J. et al. (2023). Dawn of the transformer era in speech emotion recognition: closing the valence gap. IEEE TPAMI, 45(9), 10745-10759.">46</a>]</sup> <span class="ev early">初步證據</span> 差距大小取決於資料集，而且有些群體人數很少。</p></div></section>
+
+<section class="soft"><div class="in"><h2>另一半：會表達的聲音</h2>
+<p>現在控制語音合成主要有四種方式：使用「悲傷」之類的標籤、提供一小段範例模仿、用日常語言描述，或用一道指令同時說明內容與風格。句子內部的細緻控制、長篇語音維持穩定情緒，以及標記資料不足，仍是未解的問題。&NoBreak;<sup class="c">[<a href="sources.html#ttssurvey" title="Towards controllable speech synthesis in the era of large language models: a survey (2024). arXiv 2412.06602 (preprint).">54</a>]</sup></p>
+<p>人從 AI 聲音讀出感受的能力，和聽真人一樣嗎？在 2026 年一項以華語使用者為對象的研究中，答案是否定的。人聲辨識得更準，也更快。&NoBreak;<sup class="c">[<a href="sources.html#xu" title="Xu, F. et al. (2026). A barrier or a booster? Familiarity effects on Mandarin emotion prosody recognition using AI-powered voice cloning. arXiv 2609.38794 (preprint).">55</a>]</sup> <span class="ev early">初步證據</span></p>
+<h3>誰在開發</h3>
+<p>Google 的文件記載了「affective dialog」（情感對話）選項，可依使用者的表達與語氣調整回應。在我們讀到的版本中，它是預覽設定，並非每個模型都支援。&NoBreak;<sup class="c">[<a href="sources.html#gemini" title="Google. Live API capabilities guide, affective dialog section (read December 2026).">56</a>]</sup> Hume AI 以富有表現力的語音聞名。2026 年 1 月，Google DeepMind 透過授權協議延攬其執行長與約七位工程師，Hume 表示會在新領導下繼續營運。&NoBreak;<sup class="c">[<a href="sources.html#hume" title="TechCrunch (22 January 2026). Google reportedly snags up team behind AI voice startup Hume AI.">57</a>]</sup> 這個市場變化很快，請留意日期。</p>
+<h2>該問每家廠商的五個問題</h2>
+<ol><li>標記內容是什麼？評分者有多常意見一致？</li><li>測試語音是演出的，還是自然的？</li><li>文字不變、只改語氣，會發生什麼事？</li><li>依語言、年齡、性別與口音，結果各是如何？</li><li>錄音存在哪裡？保存多久？</li></ol>
+<p class="next"><a href="uses.html">下一篇：哪裡有幫助，哪裡該停下來</a></p></div></section>
+</main>
+<footer><div class="in"><p>本頁由英文版翻譯而成，翻譯過程使用 AI 輔助。如有出入，以英文版為準。</p><p>研究整理於 2026 年 12 月。本站說明研究成果，不構成醫療或法律建議。法律、產品與評測分數都會改變，引用任何數字前，請先查看所連結的來源。</p>
+<div class="s"><a href="https://www.bateman.ai">bateman.ai</a><a href="https://www.batemanresearch.com">batemanresearch.com</a><a href="https://www.brucebateman.com">brucebateman.com</a><a href="https://www.elderlycare.io">elderlycare.io</a><a href="https://www.lifein2030.ai">lifein2030.ai</a><a href="https://www.lifein2035.ai">lifein2035.ai</a><a href="https://www.spiderbot.ai">spiderbot.ai</a></div>
+<p>© 2026 Bruce Bateman。Bateman.ai 網站群之一。affectiveprosody.ai 會轉到本站。</p></div></footer>
+<script src="../assets/site.js" defer></script></body></html>

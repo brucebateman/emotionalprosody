@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音声AIと感情プロソディ：機械は何を聞いているのか | EmotionalProsody.ai</title><meta name="description" content="音声感情認識の仕組み、自然な話し声での精度、音声言語モデルが言葉に頼る理由、そして合成音声による感情表現。">
+<link rel="canonical" href="https://www.emotionalprosody.ai/ja/machines.html"><link rel="alternate" hreflang="en" href="https://www.emotionalprosody.ai/machines.html"><link rel="alternate" hreflang="zh-Hant" href="https://www.emotionalprosody.ai/zh/machines.html"><link rel="alternate" hreflang="ja" href="https://www.emotionalprosody.ai/ja/machines.html"><link rel="alternate" hreflang="x-default" href="https://www.emotionalprosody.ai/machines.html"><meta property="og:title" content="音声AIと感情プロソディ：機械は何を聞いているのか | EmotionalProsody.ai"><meta property="og:description" content="音声感情認識の仕組み、自然な話し声での精度、音声言語モデルが言葉に頼る理由、そして合成音声による感情表現。"><meta property="og:url" content="https://www.emotionalprosody.ai/ja/machines.html"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a1038'/%3E%3Cpath d='M5 20C9 4 13 6 16 17S24 26 27 9' fill='none' stroke='%23ff7a5c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&amp;family=Noto+Serif+JP:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="in"><a class="logo" href="./">EmotionalProsody.ai</a><div class="langs" role="group" aria-label="言語"><a href="../machines.html" lang="en" hreflang="en">English</a><a href="../zh/machines.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../ja/machines.html" lang="ja" hreflang="ja" aria-current=true>日本語</a></div><nav aria-label="メインメニュー"><a href="./">ホーム</a><a href="science.html">科学</a><a href="brain.html">脳</a><a href="cultures.html">文化</a><a href="health.html">健康</a><a href="machines.html" aria-current=page>機械</a><a href="uses.html">活用</a><a href="rules.html">法規制</a><a href="sources.html">出典</a></nav></div></header>
+<main id="main">
+<div class="plum hero"><div class="in"><h1>多くの音声モデルは読んでいる。本当に聞いているものは少ない。</h1>
+<p>音声AIは、今や温かく話せます。だからといって、あなたの声を聞き取った証拠にはなりません。言葉と声が食い違うと、テストされたモデルの多くは言葉に従います。</p></div></div>
+
+<section><div class="in"><h2>読み取りの仕組み</h2>
+<ol class="time"><li><b>集める</b>演技または自然な話し声を録音します。</li><li><b>ラベルを付ける</b>何が聞こえるかを人に尋ねます。機械が学ぶのはその人たちの意見で、話し手の本当の感情ではありません。</li><li><b>学ぶ</b>すでに大量の音声を聞いたモデルを微調整します。</li><li><b>採点する</b>怒りなどのカテゴリー、または覚醒と快の度合いを出力します。</li></ol>
+<p>最も弱いのは2番目の段階です。大規模な自然音声データMSP-Podcastは、話者3,641人、409時間を収め、各発話を少なくとも5人が評価しています。主な感情についての一致度は0.41でした。0が偶然、1が完全な一致です。発話のほぼ5分の1には、合意されたラベルがありません。&NoBreak;<sup class="c">[<a href="sources.html#msp" title="Busso, C. et al. (2025). The MSP-Podcast corpus. arXiv 2509.09791 (preprint).">45</a>]</sup> <span class="ev solid">確かな証拠</span></p>
+<p>ですから、製品が「あなたの感情が分かる」と言ったら、誰の意見で訓練したのかと尋ねてください。</p></div></section>
+
+<section class="soft"><div class="in"><h2>自然な話し声ではどれほど正確か</h2>
+<div class="two"><div><h3>感情の名前を当てる</h3><p>実際のポッドキャスト音声を使った2025年の国際コンペで、上位3位に入ったチームのmacro-F1は、8つの感情で0.431でした。満点は1です。&NoBreak;<sup class="c">[<a href="sources.html#feng" title="Feng, T. et al. (2025). Developing a top-tier framework in naturalistic conditions challenge for categorized emotion prediction. Interspeech 2025.">48</a>]</sup> <span class="ev solid">確かな証拠</span></p><p>90%を超えるスコアを見たら、まずテスト音声が演技かどうかを確認してください。</p></div>
+<div><h3>感情の度合いを評価する</h3><p>連続的な尺度のほうが、モデルの成績は良くなります。優勝システムは、覚醒度0.68、快の度合い0.64、支配性0.50でした。1は評価者との完全な一致です。&NoBreak;<sup class="c">[<a href="sources.html#task2" title="First and second placed system, Interspeech 2025 emotional attribute task (2025). arXiv 2506.10930 (preprint).">49</a>]</sup></p></div></div>
+<p>快の度合いは長く難題でした。大規模な事前学習済み音声モデルが差の多くを埋めましたが、その一因は、音だけでなく言葉も捉えていることです。&NoBreak;<sup class="c">[<a href="sources.html#wagner" title="Wagner, J. et al. (2023). Dawn of the transformer era in speech emotion recognition: closing the valence gap. IEEE TPAMI, 45(9), 10745-10759.">46</a>]</sup> コンペの最良のシステムは、音声とテキストを組み合わせていました。&NoBreak;<sup class="c">[<a href="sources.html#naini" title="Naini, A. R. et al. (2025). The Interspeech 2025 challenge on speech emotion recognition in naturalistic conditions. Interspeech 2025.">47</a>]</sup> 工学としては優れています。同時に、高いスコアは、機械が声の調子を聞いた証拠にはならないということでもあります。</p></div></section>
+
+<section><div class="in"><h2>話すAIモデルに、声の調子は聞こえているのか</h2>
+<p>2026年の三つの別々のテストによれば、専用の訓練をしない限り、あまり聞こえていません。<span class="ev early">初期の証拠</span></p>
+<figure><p class="ft">二つの音声の話し方を比べる課題</p>
+<div class="bar"><span>人間の聞き手</span><div class="t"><i style="width:79.2%"></i><span class="v" style="right:20.8%;padding-right:8px;color:light-dark(#fff,#220616)">79.2%</span></div></div>
+<div class="bar dim"><span>Gemini 2.5 Flash（最良のモデル）</span><div class="t"><i style="width:61.5%"></i><span class="v" style="left:61.5%">61.5%</span></div></div>
+<figcaption>話し方、速さ、強調、年齢、性別に関する5,175組。モデルは速さで人間に近く、年齢では人間をわずかに上回りましたが、平均では大きく劣りました。&NoBreak;<sup class="c">[<a href="sources.html#parapair" title="Jeon, J. et al. (2026). ParaPairAudioBench: paralinguistic pairwise audio benchmark for LALM-as-a-judge. Interspeech 2026.">52</a>]</sup></figcaption></figure>
+<figure><p class="ft">言葉と声が矛盾するときの正答率</p>
+<div class="bar dim"><span>GPT-4o Audio</span><div class="t"><i style="width:8.6%"></i><span class="v" style="left:8.6%">8.6%</span></div></div>
+<div class="bar dim"><span>Gemini 2.5 Flash</span><div class="t"><i style="width:24.7%"></i><span class="v" style="left:24.7%">24.7%</span></div></div>
+<div class="bar dim"><span>Qwen2-Audio（公開時のまま）</span><div class="t"><i style="width:14.8%"></i><span class="v" style="left:14.8%">14.9%</span></div></div>
+<div class="bar"><span>Qwen2-Audio（専用の訓練後）</span><div class="t"><i style="width:72.3%"></i><span class="v" style="right:27.7%;padding-right:8px;color:light-dark(#fff,#220616)">72.3%</span></div></div>
+<figcaption>高齢者の声で「私は子どもです」と言うなど、惑わすように作られた2,000例。声の10の特徴を扱い、感情はその一つです。&NoBreak;<sup class="c">[<a href="sources.html#vox" title="Pang, J., Chaubey, A. and Soleymani, M. (2026). Do audio LLMs listen or read? VoxParadox. arXiv 2605.27772 (preprint).">51</a>]</sup> 新しいモデルならより良い可能性があります。</figcaption></figure>
+<p>三つ目の評価LISTENも、同じ癖を見つけました。言葉ではない音だけの場合、最良のモデルの正答率は22.7%でした。最も多い答えを常に選べば32.6%になります。&NoBreak;<sup class="c">[<a href="sources.html#listen" title="Chen, J. et al. (2026). Do audio LLMs really LISTEN, or just transcribe? EACL 2026, 5848-5877.">50</a>]</sup></p>
+<p>ただし、上の図の最後の棒を見てください。専用の訓練で、あるモデルは15%から72%に伸びました。弱点は本物ですが、直せそうです。</p></div></section>
+
+<section><div class="in"><h2>誰に対しても同じように働くのか</h2>
+<p>いいえ。公開モデルQwen2-Audioに対する2026年の監査では、英語の4つのテストで男女の精度差が15〜47ポイントありました。5つ目のテストでは、年齢で16ポイント、民族で8ポイントの差がありました。&NoBreak;<sup class="c">[<a href="sources.html#fairness" title="D&#x27;Asaro, F., Márquez Villacís, J. J., Bottino, A. and Rizzo, G. (2026). Multiclass fairness analysis of Qwen2-Audio in speech emotion recognition. EUSIPCO 2026.">53</a>]</sup> 以前の別の研究の著者は、自分たちのモデルが性別の集団間では公平でも、個々の話者の間では公平でないと報告しています。&NoBreak;<sup class="c">[<a href="sources.html#wagner" title="Wagner, J. et al. (2023). Dawn of the transformer era in speech emotion recognition: closing the valence gap. IEEE TPAMI, 45(9), 10745-10759.">46</a>]</sup> <span class="ev early">初期の証拠</span> 差の大きさはデータセットによって変わり、人数の少ない集団もありました。</p></div></section>
+
+<section class="soft"><div class="in"><h2>もう半分：感情を表す声</h2>
+<p>音声合成の制御には、今は主に四つの方法があります。「悲しい」などのラベル、まねるための短い音声、普通の言葉による説明、そして内容と話し方をまとめた一つの指示です。文の中の細かな制御、長い音声での一貫した感情、ラベル付きデータの不足は、未解決のままです。&NoBreak;<sup class="c">[<a href="sources.html#ttssurvey" title="Towards controllable speech synthesis in the era of large language models: a survey (2024). arXiv 2412.06602 (preprint).">54</a>]</sup></p>
+<p>人はAIの声からも、人間の声と同じように感情を読み取れるのでしょうか。中国語話者を対象とした2026年の研究では、いいえでした。人間の声のほうが正確に、速く認識されました。&NoBreak;<sup class="c">[<a href="sources.html#xu" title="Xu, F. et al. (2026). A barrier or a booster? Familiarity effects on Mandarin emotion prosody recognition using AI-powered voice cloning. arXiv 2609.38794 (preprint).">55</a>]</sup> <span class="ev early">初期の証拠</span></p>
+<h3>誰が作っているのか</h3>
+<p>Googleの文書には、利用者の表現と調子に合わせて返答を変える「affective dialog」（感情に応じた対話）という選択肢があります。私たちが読んだ版ではプレビュー設定で、すべてのモデルが対応しているわけではありませんでした。&NoBreak;<sup class="c">[<a href="sources.html#gemini" title="Google. Live API capabilities guide, affective dialog section (read December 2026).">56</a>]</sup> Hume AIは表現力のある音声で知られる会社です。2026年1月、Google DeepMindはライセンス契約のもとで同社のCEOと約7人のエンジニアを迎え、Humeは新しい経営陣のもとで事業を続けると述べました。&NoBreak;<sup class="c">[<a href="sources.html#hume" title="TechCrunch (22 January 2026). Google reportedly snags up team behind AI voice startup Hume AI.">57</a>]</sup> この市場の動きは速いので、日付を確認してください。</p>
+<h2>ベンダーに尋ねるべき五つの質問</h2>
+<ol><li>ラベルは何で、評価者はどれほど一致しましたか。</li><li>テスト音声は演技ですか、自然な話し声ですか。</li><li>言葉を変えず、調子だけを変えるとどうなりますか。</li><li>言語、年齢、性別、訛りごとの結果はどうですか。</li><li>録音はどこに、どれだけの期間保存されますか。</li></ol>
+<p class="next"><a href="uses.html">次へ：役立つ場面と、止まるべき場面</a></p></div></section>
+</main>
+<footer><div class="in"><p>このページは英語版をもとに、AIの支援を受けて翻訳したものです。相違がある場合は英語版が優先します。</p><p>調査は2026年12月にまとめたものです。本サイトは研究を解説するもので、医療上または法律上の助言ではありません。法律、製品、評価スコアは変わります。数値を利用する前に、リンク先の出典を確認してください。</p>
+<div class="s"><a href="https://www.bateman.ai">bateman.ai</a><a href="https://www.batemanresearch.com">batemanresearch.com</a><a href="https://www.brucebateman.com">brucebateman.com</a><a href="https://www.elderlycare.io">elderlycare.io</a><a href="https://www.lifein2030.ai">lifein2030.ai</a><a href="https://www.lifein2035.ai">lifein2035.ai</a><a href="https://www.spiderbot.ai">spiderbot.ai</a></div>
+<p>© 2026 Bruce Bateman。Bateman.aiネットワークのサイトです。affectiveprosody.aiからも本サイトに移動します。</p></div></footer>
+<script src="../assets/site.js" defer></script></body></html>
