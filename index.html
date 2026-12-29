@@ -1,145 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EmotionalProsody.ai — Machines that hear how you feel</title>
-<meta name="description" content="Prosody is the music of speech: pitch, tempo, loudness and pause. Emotional prosody AI reads that music, and answers in kind. What it can do, where it helps, and where it must stop.">
-<meta property="og:title" content="EmotionalProsody.ai — Machines that hear how you feel">
-<meta property="og:description" content="The words are only half the message. The other half is how they are said — and machines are learning to hear it.">
-<meta property="og:url" content="https://www.emotionalprosody.ai">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#22201d;--muted:#5c564e;--paper:#faf7f2;--card:#fff;--line:#e4ddd2;--accent:#7a3b5e;--accent-soft:#f3e4ec;--warm:#c0643b;--warm-soft:#f7e6dc;--gold:#b8892b;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
-h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700}
-h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:600}
-h3{font-size:1.25rem;font-weight:600}
-p{margin:0 0 1em}a{color:var(--accent)}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-section{padding:72px 0;border-top:1px solid var(--line)}
-.kicker{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);font-weight:600;margin-bottom:.6em}
-.lead{font-size:1.2rem;color:var(--muted);max-width:780px}
-nav{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--ink)}
-.logo span{color:var(--accent)}
-nav ul{display:flex;gap:20px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.9rem}
-nav ul a{color:var(--muted);text-decoration:none}
-.hero{padding:96px 0 72px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:32px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-.card h3{margin-bottom:.4em}.card p{color:var(--muted);font-size:.98rem;margin:0}
-.tag{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-bottom:12px}
-.tag.warm{background:var(--warm-soft);color:var(--warm)}
-table{width:100%;border-collapse:collapse;margin:28px 0;font-size:.98rem}
-th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-family:Fraunces,serif;font-size:1.05rem}
-blockquote{margin:32px 0;padding:8px 0 8px 24px;border-left:4px solid var(--accent);font-family:Fraunces,serif;font-size:1.35rem;line-height:1.45}
-.note{background:var(--warm-soft);border-radius:14px;padding:24px;margin-top:32px}
-.note p{margin:0;color:#6b4a38}
-footer{border-top:1px solid var(--line);padding:48px 0 64px;color:var(--muted);font-size:.95rem}
-footer .sites{display:flex;flex-wrap:wrap;gap:10px 22px;margin:16px 0}
-footer a{color:var(--muted)}
-@media(max-width:720px){nav ul{display:none}section{padding:52px 0}}
-</style>
-</head>
-<body>
-<nav><div class="wrap">
-<a class="logo" href="#">Emotional<span>Prosody</span>.ai</a>
-<ul>
-<li><a href="#what">What it is</a></li>
-<li><a href="#signals">The signals</a></li>
-<li><a href="#uses">Where it helps</a></li>
-<li><a href="#limits">Where it must stop</a></li>
-<li><a href="#horizon">2030 / 2035</a></li>
-</ul>
-</div></nav>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EmotionalProsody.ai: how voices carry feeling, and what machines can hear</title><meta name="description" content="A research guide to emotional prosody: the science, the brain, cultures, health, voice AI and the law, with every figure linked to its source.">
+<link rel="canonical" href="https://www.emotionalprosody.ai/"><meta property="og:title" content="EmotionalProsody.ai: how voices carry feeling, and what machines can hear"><meta property="og:description" content="A research guide to emotional prosody: the science, the brain, cultures, health, voice AI and the law, with every figure linked to its source."><meta property="og:url" content="https://www.emotionalprosody.ai/"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a1038'/%3E%3Cpath d='M5 20C9 4 13 6 16 17S24 26 27 9' fill='none' stroke='%23ff7a5c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in"><a class="logo" href="./">EmotionalProsody.ai</a><nav aria-label="Main"><a href="./" aria-current=page>Home</a><a href="science.html">Science</a><a href="brain.html">Brain</a><a href="cultures.html">Cultures</a><a href="health.html">Health</a><a href="machines.html">Machines</a><a href="uses.html">Uses</a><a href="rules.html">Rules</a><a href="sources.html">Sources</a></nav></div></header>
+<main id="main">
+<div class="plum hero" id="lab"><div class="in">
+<h1>Take away the words. The feeling is still there.</h1>
+<p>Emotional prosody is the pitch, pace, loudness and tone of a voice. Pick a feeling and listen. There are no words in it, only the melody.</p>
+<div class="keys" role="group" aria-label="Choose a feeling to hear"></div>
+<p id="read" aria-live="polite"></p>
+<svg role="img" aria-label="Pitch over time for the chosen feeling, with the other five feelings faint behind it"></svg>
+<p class="note">Simulated hum, not a recording. Average pitch, pitch spread, length and loudness are the measured speech averages for each feeling in a 2013 study.&NoBreak;<sup class="c">[<a href="sources.html#quinto" title="Quinto, L., Thompson, W. F. and Keating, F. L. (2013). Emotional communication in speech and music. Frontiers in Psychology, 4, 184.">6</a>]</sup> The exact shape of each line is ours.</p>
+</div></div>
 
-<header class="hero"><div class="wrap">
-<p class="kicker">Voice · Emotion · AI</p>
-<h1>Machines that hear<br>how you feel</h1>
-<p class="lead">Say “I'm fine” three ways and you have said three different things. The words carry the facts; the <strong>prosody</strong> — pitch, tempo, loudness, pause — carries the feeling. For fifty years computers transcribed the words and threw the music away. Now they are learning to hear it, and to answer in kind.</p>
-</div></header>
+<section id="what"><div class="in"><h2>What the research can and cannot tell you</h2>
+<p>So can a voice reveal a feeling? Yes, often. Can a machine read it well enough to judge a person? No. Here is what stands behind both answers.</p>
+<ul class="find">
+<li><b class="n">104 studies</b><p>People recognise emotion in a voice far better than chance, and the pattern of cues is similar from study to study.&NoBreak;<sup class="c">[<a href="sources.html#juslin03" title="Juslin, P. N. and Laukka, P. (2003). Communication of emotions in vocal expression and music performance. Psychological Bulletin, 129(5), 770-814.">4</a>]</sup></p><p><span class="ev solid">Strong evidence</span> <a href="science.html">Read the science</a></p></li>
+<li><b class="n">40.9%</b><p>That is how often a single listener named the intended emotion from voice alone in one large test. With the face as well, it rose to 63.6%.&NoBreak;<sup class="c">[<a href="sources.html#cremad" title="Cao, H. et al. (2014). CREMA-D: Crowd-sourced Emotional Multimodal Actors Dataset. IEEE Transactions on Affective Computing, 5(4), 377-390.">8</a>]</sup> Better than chance is not the same as reliable.</p><p><span class="ev solid">Strong evidence</span> <a href="science.html#accuracy">See the numbers</a></p></li>
+<li><b class="n">74% to 52%</b><p>The same German recordings were understood best in Germany and least well in Indonesia.&NoBreak;<sup class="c">[<a href="sources.html#scherer01" title="Scherer, K. R., Banse, R. and Wallbott, H. G. (2001). Emotion inferences from vocal expression correlate across languages and cultures. Journal of Cross-Cultural Psychology, 32(1), 76-92.">13</a>]</sup> Feeling travels across languages, but loses something on the way.</p><p><span class="ev debated">Debated</span> <a href="cultures.html">Compare cultures</a></p></li>
+<li><b class="n">About 70%</b><p>That share of people with a right hemisphere stroke is estimated to have trouble hearing emotion in voices in the first days.&NoBreak;<sup class="c">[<a href="sources.html#sheppard" title="Sheppard, S. M. et al. (2022). The company prosodic deficits keep following right hemisphere stroke: a systematic review. Journal of the International Neuropsychological Society, 28(10), 1075-1090.">28</a>]</sup></p><p><span class="ev early">Early evidence</span> <a href="brain.html">Inside the brain</a></p></li>
+<li><b class="n">79% vs 62%</b><p>Humans against the best AI model tested, when asked to compare how two clips were spoken.&NoBreak;<sup class="c">[<a href="sources.html#parapair" title="Jeon, J. et al. (2026). ParaPairAudioBench: paralinguistic pairwise audio benchmark for LALM-as-a-judge. Interspeech 2026.">52</a>]</sup> Many voice models still lean on the words.</p><p><span class="ev early">Early evidence</span> <a href="machines.html">What machines hear</a></p></li>
+<li><b class="n">€35 million</b><p>The top fine, or 7% of world turnover if higher, for banned AI practices in the EU.&NoBreak;<sup class="c">[<a href="sources.html#art99" title="EU AI Act, article 99 (European Commission AI Act Service Desk).">67</a>]</sup> Inferring emotions at work or in school is on that list.&NoBreak;<sup class="c">[<a href="sources.html#art5" title="EU AI Act, Regulation (EU) 2024/1689, recital 44 (European Commission AI Act Service Desk).">62</a>]</sup></p><p><span class="ev solid">Strong evidence</span> <a href="rules.html">Know the rules</a></p></li>
+</ul></div></section>
 
-<section id="what"><div class="wrap">
-<p class="kicker">01 · What it is</p>
-<h2>Prosody is the music of speech</h2>
-<p class="lead">Emotional prosody is the part of your voice that is not words. It is how a listener knows you are tired before you say so, how a nurse hears pain in a short answer, how a child knows a parent is cross from one syllable.</p>
-<blockquote>“The words are only half the message. The other half is how they are said.”</blockquote>
-<p>Two capabilities have arrived together. <strong>Reading</strong>: models that score dozens of expressive dimensions — hesitation, anxiety, amusement, confidence — directly from the sound of a voice, in real time. <strong>Answering</strong>: speech synthesis that chooses its own tone, pace and warmth to fit the moment, instead of reading a script flatly. Put them in one loop and you get a voice agent that slows down when you sound confused and softens when you sound frustrated — before you have finished the sentence.</p>
-<p>Companies such as Hume AI build exactly this loop: an empathic voice interface that measures expression from prosody and generates replies whose delivery matches the emotional context. That is the difference between a transcript with a voice attached and a conversation.</p>
+<section class="soft" id="guess"><div class="in"><h2>Can you name the feeling from the hum alone?</h2>
+<p>Play a mystery hum, then choose. It is hard, and that is the lesson: pitch, pace and loudness are only part of the signal. A real voice adds breath, roughness and tremor, and real life adds the situation.</p>
+<div class="keys"><button type="button" class="go">Play a mystery hum</button></div>
+<div class="keys" role="group" aria-label="Your answer"></div><p id="res" aria-live="polite"></p></div></section>
+
+<section><div class="in"><h2>How we label what we say</h2>
+<div class="two"><div>
+<p><span class="ev solid">Strong evidence</span> Meta-analyses, large datasets or the text of the law.</p>
+<p><span class="ev debated">Debated</span> Good studies that disagree. We show you both sides.</p></div><div>
+<p><span class="ev early">Early evidence</span> Small, recent, uncontrolled or not yet repeated.</p>
+<p><span class="ev view">Our view</span> Opinion or forecast. No study proves it.</p></div></div>
+<p>Every number carries a link to its source, and the <a href="sources.html">source list</a> says whether we opened the paper itself or only its abstract.</p>
+<p class="quote">Voice AI is easiest to defend when the person being heard is the person being helped.</p>
+<p><span class="ev view">Our view</span> It is hardest to defend when that person is being scored for someone else's benefit. The rest of this site is the evidence for that line.</p>
 </div></section>
-
-<section id="signals"><div class="wrap">
-<p class="kicker">02 · The signals</p>
-<h2>What the machine actually hears</h2>
-<p class="lead">No single cue means one emotion. Prosody works the way human listening does: many weak signals, read together, against a baseline of how this person usually sounds.</p>
-<table>
-<tr><th>Signal</th><th>What changes</th><th>What it can suggest</th></tr>
-<tr><td><strong>Pitch contour</strong></td><td>Rising, falling, flattened melody</td><td>Question vs statement, excitement, low mood, fatigue</td></tr>
-<tr><td><strong>Tempo &amp; pausing</strong></td><td>Speeding up, long gaps, filled pauses</td><td>Anxiety, searching for words, cognitive load</td></tr>
-<tr><td><strong>Loudness &amp; energy</strong></td><td>Projection, trailing off</td><td>Confidence, withdrawal, physical frailty</td></tr>
-<tr><td><strong>Voice quality</strong></td><td>Breathiness, roughness, tremor</td><td>Stress, illness, ageing of the vocal system</td></tr>
-<tr><td><strong>Turn-taking</strong></td><td>Interruptions, back-channels, silence</td><td>Engagement, confusion, whether the other party feels heard</td></tr>
-</table>
-<p>The baseline matters more than the snapshot. A naturally quiet person is not “withdrawn” every day; a change from <em>their</em> normal is the signal. That is why the strongest uses are longitudinal — the same voice, heard over weeks — and the weakest are one-off judgements of strangers.</p>
-</div></section>
-
-<section id="uses"><div class="wrap">
-<p class="kicker">03 · Where it helps</p>
-<h2>Four places feeling is information</h2>
-<div class="grid">
-<div class="card"><span class="tag">Elder care</span><h3>The companion that notices</h3><p>A voice companion for an older person living alone can hear flattening pitch, longer pauses and quieter speech over weeks — early signs of low mood or decline — and tell a family member or clinician, with consent. This is the bridge to <a href="https://www.elderlycare.io">elderlycare.io</a>: ambient AI that senses without a camera.</p></div>
-<div class="card"><span class="tag">Education</span><h3>The tutor that hears confusion</h3><p>A good human tutor hears the hesitation before the wrong answer. A prosody-aware tutor can slow down, re-ask differently, and protect the productive struggle instead of steamrolling it with the answer. See <a href="https://www.lifein2030.ai">lifein2030.ai</a> on one tutor per child.</p></div>
-<div class="card"><span class="tag">Health</span><h3>Voice as a vital sign</h3><p>Remote telemedicine already moves the visit into the home; voice adds a measurement the patient does not have to perform. Change in speech tempo and energy is a cheap, daily signal between appointments — a prompt to check, never a diagnosis.</p></div>
-<div class="card"><span class="tag">Everyday machines</span><h3>Cars, homes, robots</h3><p>A car that hears drowsiness, a home that hears a fall in the voice before the fall, a care robot whose tone matches the person it is helping. Physical AI needs a voice that fits the body it is in — see <a href="https://www.lifein2035.ai">lifein2035.ai</a>.</p></div>
-</div>
-</div></section>
-
-<section id="limits"><div class="wrap">
-<p class="kicker">04 · Where it must stop</p>
-<h2>Reading feelings is not a neutral act</h2>
-<p class="lead">The same signal that helps a nurse can be used to pressure a customer, screen a job applicant, or nudge a lonely person into buying. The technology does not decide; the rules around it do.</p>
-<div class="grid">
-<div class="card"><span class="tag warm">Consent</span><h3>Measured only with permission</h3><p>Emotion measurement should be opt-in, visible, and revocable — especially in workplaces, schools and care settings where saying no is hard.</p></div>
-<div class="card"><span class="tag warm">Humility</span><h3>A prompt, not a verdict</h3><p>Prosody suggests; it does not diagnose. Culture, language, disability and a bad phone line all bend the signal. Any consequential decision needs a human and other evidence.</p></div>
-<div class="card"><span class="tag warm">Privacy</span><h3>Keep the voice at home</h3><p>Raw voice is biometric. The safer architecture processes prosody on the device and sends only the derived signal — a trend, an alert — never a library of recordings.</p></div>
-</div>
-<div class="note"><p><strong>Our view:</strong> emotional prosody is most defensible where the person being heard is the person being helped — care, learning, health — and least defensible where they are being scored for someone else's benefit.</p></div>
-</div></section>
-
-<section id="horizon"><div class="wrap">
-<p class="kicker">05 · 2030 / 2035</p>
-<h2>Where this goes</h2>
-<table>
-<tr><th></th><th>2030 — likely</th><th>2035 — plausible</th></tr>
-<tr><td><strong>Companions</strong></td><td>Voice companions in elder-care programmes that report mood trends to family, with consent</td><td>Embodied companions whose tone, memory and health coaching are one system</td></tr>
-<tr><td><strong>Tutors</strong></td><td>Prosody-aware pacing standard in AI tutoring; confusion heard, not just errors marked</td><td>Assessment that tests understanding, because answers are free and hesitation is data</td></tr>
-<tr><td><strong>Health</strong></td><td>Voice trend as a reimbursed remote-monitoring signal in some systems</td><td>Daily voice check-ins as routine as a blood-pressure cuff for chronic care</td></tr>
-<tr><td><strong>Rules</strong></td><td>Emotion inference restricted in work and education under EU-style AI rules</td><td>On-device prosody with auditable consent as the default architecture</td></tr>
-</table>
-<p>Labels follow the house style of our sister sites: <em>likely</em> means the pieces exist and are shipping; <em>plausible</em> means the path is visible but not guaranteed.</p>
-</div></section>
-
-<footer><div class="wrap">
-<p><strong>EmotionalProsody.ai</strong> — part of the <a href="https://www.bateman.ai">Bateman.ai</a> network: research once, verify, reuse.</p>
-<div class="sites">
-<a href="https://www.bateman.ai">bateman.ai</a>
-<a href="https://www.spiderbot.ai">spiderbot.ai</a>
-<a href="https://www.batemanresearch.com">batemanresearch.com</a>
-<a href="https://www.brucebateman.com">brucebateman.com</a>
-<a href="https://www.lifein2030.ai">lifein2030.ai</a>
-<a href="https://www.lifein2035.ai">lifein2035.ai</a>
-<a href="https://www.elderlycare.io">elderlycare.io</a>
-<a href="https://www.affectiveprosody.ai">affectiveprosody.ai</a>
-</div>
-<p>© <span id="y"></span> Bruce Bateman. Sister domain affectiveprosody.ai points here.</p>
-</div></footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
-</body>
-</html>
+</main>
+<footer><div class="in"><p>Research compiled December 2026. This site explains research. It is not medical or legal advice. Laws, products and benchmark scores change, so check the linked source before you rely on a figure.</p>
+<div class="s"><a href="https://www.bateman.ai">bateman.ai</a><a href="https://www.batemanresearch.com">batemanresearch.com</a><a href="https://www.brucebateman.com">brucebateman.com</a><a href="https://www.elderlycare.io">elderlycare.io</a><a href="https://www.lifein2030.ai">lifein2030.ai</a><a href="https://www.lifein2035.ai">lifein2035.ai</a><a href="https://www.spiderbot.ai">spiderbot.ai</a></div>
+<p>© 2026 Bruce Bateman. Part of the Bateman.ai network. affectiveprosody.ai points here.</p></div></footer>
+<script src="assets/site.js" defer></script></body></html>
