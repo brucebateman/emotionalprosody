@@ -10,7 +10,7 @@ from sources import S
 from i18n import L, PAGE_NAMES, WHY
 ROOT = pathlib.Path(__file__).parent.parent
 SITE = "https://www.emotionalprosody.ai"
-PAGES = ["index", "science", "brain", "cultures", "health", "machines", "uses", "rules", "sources"]
+PAGES = ["index", "agents", "devices", "machines", "uses", "rules", "science", "brain", "cultures", "health", "sources"]
 NUM = {k: i + 1 for i, k in enumerate(S)}
 used = set()
 
@@ -27,7 +27,7 @@ def bars(m):
     for r in rows:
         label, val, shown, *dim = r.strip().split(";")
         pct = float(val) / float(top) * 100
-        pos = f"left:{pct:.1f}%" if pct < 72 else f"right:{100-pct:.1f}%;padding-right:8px;color:light-dark(#fff,#220616)"
+        pos = f"left:{pct:.1f}%" if pct < 72 else (f"right:{100-pct:.1f}%;padding-right:8px" + ("" if dim else ";color:light-dark(#fff,#220616)"))
         out.append(f'<div class="bar{" dim" if dim else ""}"><span>{label}</span><div class="t"><i style="width:{pct:.1f}%"></i><span class="v" style="{pos}">{shown}</span></div></div>')
     return "\n".join(out)
 

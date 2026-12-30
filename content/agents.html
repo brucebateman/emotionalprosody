@@ -1,0 +1,60 @@
+Voice agents: how AI learned to hold a conversation | EmotionalProsody.ai
+How AI voice agents take turns, handle interruptions and respond to tone, what vendors claim, what tests show, and how to design one well.
+<div class="plum hero"><div class="in"><h1>From taking turns to talking together</h1>
+<p>The first voice assistants waited for a command. The new ones listen while they speak, answer in about a second, and try to sound like someone. Whether they hear you is a separate question.</p></div></div>
+
+<section><div class="in"><h2>What changed in 2026?</h2>
+<ol class="time"><li><b>4 February</b>Amazon opens Alexa+ to everyone in the US. You say the name once and keep talking.[[alexaplus]]</li>
+<li><b>8 July</b>OpenAI launches GPT-Live, which listens and speaks at the same time.[[gptlive]]</li>
+<li><b>14 September</b>Apple starts a beta of Siri AI, in English first.[[siridate]] Users can set how expressive and how fast the voice is.[[siriai]]</li>
+<li><b>18 December</b>GPT-Live-1.2 adds live video, and OpenAI says it can tell speakers apart in a noisy place and knows when it is being addressed.[[gpt12]]</li></ol>
+<p>These dates come from the companies and the press. This page was checked on 30 December 2026, and the market moves monthly.</p></div></section>
+
+<section class="soft"><div class="in"><h2>Three ways to build a talking agent</h2>
+<div class="tw"><table class="stack"><thead><tr><th>Design</th><th>How it works</th><th>What happens to your tone</th></tr></thead><tbody>
+<tr><td><b>Chain</b></td><td>Speech becomes text, a language model answers in text, and a synthetic voice reads it out.</td><td>It is dropped at the first step. OpenAI says such pipelines ignored cues such as tone and pacing.[[gptbuild]]</td></tr>
+<tr><td><b>Speech to speech</b></td><td>One model takes in sound and gives back sound.</td><td>It can reach the model. Tests show the model may still follow the words. See <a href="machines.html">what machines hear</a>.</td></tr>
+<tr><td><b>Full duplex</b></td><td>The model keeps listening while it talks, and decides moment by moment whether to speak, wait or stop.[[gptlive]]</td><td>Pauses, hesitation and interruptions become part of the signal, not only pitch.</td></tr></tbody></table></div>
+<p>Why does this matter to a buyer? Two products can sound equally warm, and one of them may never have received your tone at all.</p></div></section>
+
+<section id="timing"><div class="in"><h2>How long is a natural pause?</h2>
+<p>People are fast. Across ten languages, the average gap before an answer to a yes or no question was 0.21 seconds. In Japanese it was close to zero, and in Danish almost half a second.[[stivers]] {{solid}} So listeners must be predicting the end of the sentence, not waiting for it.</p>
+<p>Listen to the same exchange with different silences.</p>
+<div class="keys" id="gap" role="group" aria-label="Choose a silence to hear"><button type="button" data-gap="0.21">People, 0.21 s</button><button type="button" data-gap="0.41">Gemini 4 Live, 0.41 s</button><button type="button" data-gap="1.4">GPT-Live-1.2, 1.40 s</button></div>
+<p id="turn" aria-live="polite"></p>
+<figure>{{bars|Seconds before the reply starts, shorter is more natural|1.6|People, average of ten languages;0.21;0.21 s|Gemini 4 Live, high thinking;0.41;0.41 s;dim|GPT-Realtime-2.1, minimal thinking;0.97;0.97 s;dim|Gemini 3.8 Live;1.18;1.18 s;dim|GPT-Live-1.2, high thinking;1.40;1.40 s;dim}}
+<figcaption>Model figures are the time to first audio on one set of hard questions, without your network delay.[[aaspeech]] The human figure is from everyday conversation.[[stivers]] The two were measured differently, so read the chart as a rough guide. A slower model may also be thinking harder.</figcaption></figure>
+<h3>Who gets cut off?</h3>
+<p>An agent that waits for silence has to guess how much silence means "finished". In one open test, 8% of recordings from people in their twenties held a pause of 0.7 seconds or more. For people in their sixties it was about 20%.[[agegap]] {{early}} An agent set to that limit would talk over them. The recordings were read aloud, so real conversation may be worse.</p>
+<p>Do older people want an agent that interrupts? Often, if it is helping. Sixteen adults aged 60 to 90 took more turns with an agent that could interrupt and say "mm-hm", and most called those small signals necessary. Three preferred the quiet one and found interruptions impolite.[[bargein]] {{early}}</p>
+<p>And when you interrupt, does it stop? In a 2025 test with synthetic speech, one commercial model, Gemini 2.5 Flash Live, gave way 94% of the time. Three open models managed 23% to 54%.[[flexi]] {{early}}</p></div></section>
+
+<section class="soft"><div class="in"><h2>Can they get the job done by voice?</h2>
+<p>In a test published in March 2026, agents handled simulated customer calls. With clean audio the best voice agent finished 51% of tasks. With accents, noise and interruptions it was 38%. A strong text model finished 85% of the same tasks.[[tauvoice]] {{early}}</p>
+<p>That gap may already be closing. In December the best voice model scored 89% on a newer version of the test.[[tau2]] The versions and the scoring differ, so do not read the two numbers as one trend. All of these callers were simulated.</p></div></section>
+
+<section><div class="in"><h2>Does your tone reach the agent?</h2>
+<p>The vendors say different things, and the wording matters.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Maker</th><th>What it says</th><th>What we could not confirm</th></tr></thead><tbody>
+<tr><td><b>Amazon</b></td><td>Alexa+ can pick up on excitement, sarcasm and criticism, and respond to your mood.[[alexaplus]]</td><td>How often it is right. We found no published test.</td></tr>
+<tr><td><b>Google</b></td><td>Some older models had a switch called affective dialog, to adapt to your expression and tone.[[gemini]] It is removed in Gemini 3.8 Live,[[gem38]] and developers moving to Gemini 4 Live are told to delete it.[[gem4mig]]</td><td>Why, and whether the newer models adapt to tone without it.</td></tr>
+<tr><td><b>OpenAI</b></td><td>GPT-Live follows pauses, interruptions and changes in pace.[[gptlive]] Version 1.2 is described as more natural and expressive.[[gpt12]]</td><td>Whether it infers feelings. The pages we read do not say.</td></tr></tbody></table></div>
+<p>What do independent tests find? Naming an emotion is still weak, while comparing is stronger. In a 2026 benchmark from the voice company Hume AI, the best model named the right emotion in 22.7% of clips. Asked which of two clips showed more of a feeling, the best was right 88.5% of the time.[[rwvoice]] {{early}}</p>
+<p>And when agents do hear distress, do they sound different? In another 2026 test, they did not. None of 44 measures of delivery changed reliably when the client sounded distressed.[[heard]] The clients' voices were synthetic, and some of the authors work for a company whose model was in the test. {{early}}</p>
+<p>Our reading: today an agent is better at noticing that you sound different than at knowing why. Design for the first. {{view}}</p></div></section>
+
+<section class="soft" id="feeling"><div class="in"><h2>Should an agent show feeling back?</h2>
+<div class="two"><div><h3>The case for</h3><p>People like it. In a study of 30 students, an agent that used their tone was rated higher for rapport and human-likeness, and 28 of 30 would choose it again.[[vragent]] The effect cannot be pinned on tone alone, because that agent was also told to be empathic. It misread most of the angry lines, too. {{early}}</p><p>A flat reply to a frightened caller is also a choice, and rarely a kind one. {{view}}</p></div>
+<div><h3>The case against</h3><p>Warmth can cost accuracy. Five language models retrained to be warmer made 10 to 30 percentage points more errors, and were about 40% more likely to agree with a user's false belief.[[warm]] That was text chat. We found no matching test for voice.</p><p>Warmth can also bind. OpenAI's own score for handling emotional reliance slipped from 0.88 to 0.82 with GPT-Live-1.[[gptlive]] The company said the change was not statistically significant.[[vbgpt]]</p></div></div>
+<p>There is a further problem. People struggle to hear who is human. In a UK study, listeners judged 58% of cloned voices to be human, against 62% of real ones.[[clones]] So an agent has to say what it is, because its voice will not. {{early}}</p></div></section>
+
+<section><div class="in"><h2>Seven rules for a good voice agent</h2>
+<p>{{view}} These follow from the evidence above. They are ours, not an industry standard.</p>
+<ol><li><b>Say you are AI</b> in the first sentence, and again if asked.</li>
+<li><b>Let people interrupt,</b> and stop at once when they do.</li>
+<li><b>Wait longer for slow speakers.</b> Make the pause adjustable.</li>
+<li><b>Act on change, not on labels.</b> "You sound rushed. Shall I be brief?" is better than "I detect anger."</li>
+<li><b>Check with words.</b> If the tone and the words disagree, ask.</li>
+<li><b>Be warm in manner, strict in facts.</b> Test accuracy with the friendly voice switched on.</li>
+<li><b>Hand over to a person</b> when the caller is in distress, and say that you are doing it.</li></ol>
+<p class="next"><a href="devices.html">Next: the new devices that listen</a></p></div></section>
