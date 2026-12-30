@@ -3,7 +3,7 @@
 --soft:light-dark(#f8edf3,#28131f);--line:light-dark(#e3d0db,#46293a);--link:light-dark(#8a2360,#ff9fc8);
 --mark:light-dark(#a02c6d,#e66aa6);--track:light-dark(#f0dfe8,#38202d);--plum:light-dark(#4a1038,#3a0c2c);--hot:#ff7a5c;--onplum:#fff3f8;--onplum2:#e5bfd4}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0 0 .5em;text-wrap:balance}
 h1{font-size:clamp(2.1rem,5vw,3.25rem);font-weight:700}
@@ -91,5 +91,9 @@ body:is(:lang(zh-Hant),:lang(ja)),:is(:lang(zh-Hant),:lang(ja)) button{font-fami
 body:is(:lang(zh-Hant),:lang(ja)){line-height:1.8}
 :is(:lang(zh-Hant),:lang(ja)) :is(h1,h2){font-weight:700;letter-spacing:.01em}:is(:lang(zh-Hant),:lang(ja)) h1{font-size:clamp(1.9rem,4.4vw,2.9rem)}
 :lang(ja) :is(h1,h2,h3,.quote){word-break:auto-phrase}
-@media(max-width:1150px){header.top .in{flex-wrap:wrap;gap:0;padding-top:8px}nav{order:2;margin:0 -9px;width:calc(100% + 18px)}}
+header.top .in{flex-wrap:wrap;gap:0;padding-top:8px}nav{order:2;margin:0 -9px;width:calc(100% + 18px)}
 @media(max-width:400px){.logo{font-size:1.02rem}.langs a{padding:12px 5px;font-size:.8rem}}
+.said{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 20px;align-items:baseline;margin:22px 0 0}.said dt{color:var(--onplum2);font-weight:400}.said dd{margin:0;color:var(--onplum);font:600 1.5rem/1.3 var(--serif,Fraunces,Georgia,serif)}.said #read{font:600 1rem/1.6 var(--sans,Inter,system-ui,sans-serif);margin:0}
+#turn{font-weight:600;min-height:1.8em}
+@media(max-width:600px){.said{grid-template-columns:minmax(0,1fr);gap:0}.said dd{margin-bottom:10px}}
+:lang(zh-Hant) :is(h1,h2,h3){word-break:keep-all;overflow-wrap:anywhere}

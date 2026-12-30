@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音声エージェント：AIはどう会話を覚えたか | EmotionalProsody.ai</title><meta name="description" content="AI音声エージェントの話者交代、割り込みへの対応、声の調子への反応。メーカーの主張、テストの結果、そして良い設計の条件。">
+<link rel="canonical" href="https://www.emotionalprosody.ai/ja/agents.html"><link rel="alternate" hreflang="en" href="https://www.emotionalprosody.ai/agents.html"><link rel="alternate" hreflang="zh-Hant" href="https://www.emotionalprosody.ai/zh/agents.html"><link rel="alternate" hreflang="ja" href="https://www.emotionalprosody.ai/ja/agents.html"><link rel="alternate" hreflang="x-default" href="https://www.emotionalprosody.ai/agents.html"><meta property="og:title" content="音声エージェント：AIはどう会話を覚えたか | EmotionalProsody.ai"><meta property="og:description" content="AI音声エージェントの話者交代、割り込みへの対応、声の調子への反応。メーカーの主張、テストの結果、そして良い設計の条件。"><meta property="og:url" content="https://www.emotionalprosody.ai/ja/agents.html"><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a1038'/%3E%3Cpath d='M5 20C9 4 13 6 16 17S24 26 27 9' fill='none' stroke='%23ff7a5c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&amp;family=Noto+Serif+JP:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css"></head><body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="top"><div class="in"><a class="logo" href="./">EmotionalProsody.ai</a><div class="langs" role="group" aria-label="言語"><a href="../agents.html" lang="en" hreflang="en">English</a><a href="../zh/agents.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="../ja/agents.html" lang="ja" hreflang="ja" aria-current=true>日本語</a></div><nav aria-label="メインメニュー"><a href="./">ホーム</a><a href="agents.html" aria-current=page>エージェント</a><a href="devices.html">デバイス</a><a href="machines.html">聞く力</a><a href="uses.html">活用</a><a href="rules.html">法規制</a><a href="science.html">科学</a><a href="brain.html">脳</a><a href="cultures.html">文化</a><a href="health.html">健康</a><a href="sources.html">出典</a></nav></div></header>
+<main id="main">
+<div class="plum hero"><div class="in"><h1>交互に話すから、一緒に話すへ</h1>
+<p>最初の音声アシスタントは、命令を待っていました。新しいものは話しながら聞き、1秒ほどで答え、人らしく聞こえようとします。あなたの声を聞き取れているかどうかは、別の問題です。</p></div></div>
+
+<section><div class="in"><h2>2026年に何が変わったのか</h2>
+<ol class="time"><li><b>2月4日</b>Amazonが米国の全利用者にAlexa+を開放。一度名前を呼べば、そのまま話し続けられます。&NoBreak;<sup class="c">[<a href="sources.html#alexaplus" title="Amazon (4 February 2026). Here&#x27;s what Amazon&#x27;s new Alexa+ can do for you.">19</a>]</sup></li>
+<li><b>7月8日</b>OpenAIが、同時に聞き、話すGPT-Liveを公開。&NoBreak;<sup class="c">[<a href="sources.html#gptlive" title="OpenAI (8 July 2026). GPT-Live system card.">2</a>]</sup></li>
+<li><b>9月14日</b>AppleがSiri AIのベータ版を、まず英語で開始。&NoBreak;<sup class="c">[<a href="sources.html#siridate" title="The Next Web (September 2026). Apple releases iOS 27 and Siri AI, but you&#x27;ll have to join a waitlist.">22</a>]</sup> 声の表現力と速さを設定できます。&NoBreak;<sup class="c">[<a href="sources.html#siriai" title="Apple (September 2026). Siri AI, a profoundly more capable and personal assistant, is here.">21</a>]</sup></li>
+<li><b>12月18日</b>GPT-Live-1.2がライブ映像に対応。騒がしい場所でも話者を区別し、自分が話しかけられていることが分かるとOpenAIは説明しています。&NoBreak;<sup class="c">[<a href="sources.html#gpt12" title="OpenAI (18 December 2026). Introducing GPT-Live-1.2.">4</a>]</sup></li></ol>
+<p>日付は各社の発表と報道によります。このページは2026年12月30日に確認しました。市場は毎月動いています。</p></div></section>
+
+<section class="soft"><div class="in"><h2>話すエージェントの三つの作り方</h2>
+<div class="tw"><table class="stack"><thead><tr><th>設計</th><th>仕組み</th><th>声の調子はどうなるか</th></tr></thead><tbody>
+<tr><td><b>連結型</b></td><td>音声を文字にし、言語モデルが文字で答え、合成音声が読み上げます。</td><td>最初の段階で失われます。OpenAIは、こうした方式が調子や間合いなどの手がかりを無視していたと述べています。&NoBreak;<sup class="c">[<a href="sources.html#gptbuild" title="OpenAI (3 August 2026). How we built a realtime system for responsive voice AI in six months.">3</a>]</sup></td></tr>
+<tr><td><b>音声から音声へ</b></td><td>一つのモデルが音を受け取り、音で返します。</td><td>モデルまで届きえます。ただしテストでは、モデルが言葉のほうに従うことがあります。<a href="machines.html">機械が聞いているもの</a>をご覧ください。</td></tr>
+<tr><td><b>全二重</b></td><td>モデルは話しながら聞き続け、話すか、待つか、止まるかをその都度決めます。&NoBreak;<sup class="c">[<a href="sources.html#gptlive" title="OpenAI (8 July 2026). GPT-Live system card.">2</a>]</sup></td><td>高さだけでなく、間、ためらい、割り込みも信号の一部になります。</td></tr></tbody></table></div>
+<p>買う側にとって、なぜ重要なのでしょうか。二つの製品が同じくらい温かく聞こえても、片方にはあなたの声の調子がまったく届いていないかもしれないからです。</p></div></section>
+
+<section id="timing"><div class="in"><h2>自然な間はどれくらいか</h2>
+<p>人は速く答えます。10の言語で、「はい・いいえ」の質問に答えるまでの平均の間は0.21秒でした。日本語ではほぼゼロ、デンマーク語では約0.5秒です。&NoBreak;<sup class="c">[<a href="sources.html#stivers" title="Stivers, T. et al. (2009). Universals and cultural variation in turn-taking in conversation. PNAS, 106(26), 10587-10592.">1</a>]</sup> <span class="ev solid">確かな証拠</span> つまり聞き手は、文の終わりを待っているのではなく、予測しているはずです。</p>
+<p>同じやり取りを、違う長さの沈黙で聞いてみてください。</p>
+<div class="keys" id="gap" role="group" aria-label="聞きたい沈黙の長さを選ぶ"><button type="button" data-gap="0.21">人間、0.21秒</button><button type="button" data-gap="0.41">Gemini 4 Live、0.41秒</button><button type="button" data-gap="1.4">GPT-Live-1.2、1.40秒</button></div>
+<p id="turn" aria-live="polite"></p>
+<figure><p class="ft">返事が始まるまでの秒数（短いほど自然）</p>
+<div class="bar"><span>人間、10言語の平均</span><div class="t"><i style="width:13.1%"></i><span class="v" style="left:13.1%">0.21秒</span></div></div>
+<div class="bar dim"><span>Gemini 4 Live（思考：高）</span><div class="t"><i style="width:25.6%"></i><span class="v" style="left:25.6%">0.41秒</span></div></div>
+<div class="bar dim"><span>GPT-Realtime-2.1（思考：最小）</span><div class="t"><i style="width:60.6%"></i><span class="v" style="left:60.6%">0.97秒</span></div></div>
+<div class="bar dim"><span>Gemini 3.8 Live</span><div class="t"><i style="width:73.8%"></i><span class="v" style="right:26.2%;padding-right:8px">1.18秒</span></div></div>
+<div class="bar dim"><span>GPT-Live-1.2（思考：高）</span><div class="t"><i style="width:87.5%"></i><span class="v" style="right:12.5%;padding-right:8px">1.40秒</span></div></div>
+<figcaption>モデルの数値は、難しい質問のセットで最初の音が出るまでの時間です。通信の遅れは含みません。&NoBreak;<sup class="c">[<a href="sources.html#aaspeech" title="Artificial Analysis. Speech to speech leaderboard, time to first audio (read December 2026).">8</a>]</sup> 人間の数値は日常会話によるものです。&NoBreak;<sup class="c">[<a href="sources.html#stivers" title="Stivers, T. et al. (2009). Universals and cultural variation in turn-taking in conversation. PNAS, 106(26), 10587-10592.">1</a>]</sup> 測り方が違うため、大まかな目安として見てください。遅いモデルは、より深く考えている可能性もあります。</figcaption></figure>
+<h3>話をさえぎられるのは誰か</h3>
+<p>沈黙を待つエージェントは、どれだけ黙れば「終わり」なのかを推測しなければなりません。ある公開テストでは、20代の録音の8%に、0.7秒以上の間がありました。60代では約20%です。&NoBreak;<sup class="c">[<a href="sources.html#agegap" title="Zahiri, K. (2026). asr-age-gap, an open test on 2,760 recordings (GitHub, not peer reviewed).">13</a>]</sup> <span class="ev early">初期の証拠</span> その長さで区切るエージェントは、話の途中に割り込みます。録音は朗読なので、実際の会話ではもっと多いかもしれません。</p>
+<p>高齢者は、割り込むエージェントを望むのでしょうか。助けになるなら、多くの場合は望みます。60〜90歳の16人は、割り込んだり「うん、うん」と相づちを打ったりできるエージェントのほうが、話す回数が増えました。多くの人が、こうした小さな合図を必要だと答えています。3人は静かなほうを好み、割り込みを失礼だと感じました。&NoBreak;<sup class="c">[<a href="sources.html#bargein" title="Liu, C. et al. (2025). Toward enabling natural conversation with older adults via the design of LLM-powered voice agents that support interruptions and backchannels. CHI 2025.">12</a>]</sup> <span class="ev early">初期の証拠</span></p>
+<p>では、あなたが割り込んだら止まるのでしょうか。合成音声を使った2025年のテストでは、商用モデルのGemini 2.5 Flash Liveが94%の場合に話を譲りました。三つの公開モデルでは23%から54%でした。&NoBreak;<sup class="c">[<a href="sources.html#flexi" title="Ge, Y. et al. (2025). FLEXI: benchmarking full-duplex human-LLM speech interaction. arXiv 2509.22243 (preprint).">11</a>]</sup> <span class="ev early">初期の証拠</span></p></div></section>
+
+<section class="soft"><div class="in"><h2>声だけで用事は済むのか</h2>
+<p>2026年3月に発表されたテストでは、エージェントが模擬の顧客電話に対応しました。音声がきれいな条件で、最良の音声エージェントは課題の51%を完了しました。訛り、雑音、割り込みを加えると38%です。強力なテキストモデルは、同じ課題の85%を完了しました。&NoBreak;<sup class="c">[<a href="sources.html#tauvoice" title="Ray, S., Dhandhania, K., Barres, V. and Narasimhan, K. (2026). tau-Voice: benchmarking full-duplex voice agents on real-world domains. arXiv 2603.13686 (preprint). Three authors work at Sierra, a company that sells agents.">9</a>]</sup> <span class="ev early">初期の証拠</span></p>
+<p>この差は、すでに縮まりつつあるのかもしれません。12月には、最良の音声モデルが新しい版のテストで89%を記録しました。&NoBreak;<sup class="c">[<a href="sources.html#tau2" title="OrcaRouter (December 2026). GPT-Live-1.2 tops tau-Voice 2.0. Reports a run by Artificial Analysis.">10</a>]</sup> 版も採点方法も違うので、二つの数値を一つの傾向として読まないでください。電話の相手は、すべて模擬です。</p></div></section>
+
+<section><div class="in"><h2>声の調子はエージェントに届いているのか</h2>
+<p>メーカーの説明はそれぞれ違い、言葉づかいが重要です。</p>
+<div class="tw"><table class="stack"><thead><tr><th>メーカー</th><th>説明</th><th>確認できなかったこと</th></tr></thead><tbody>
+<tr><td><b>Amazon</b></td><td>Alexa+は興奮、皮肉、批判を感じ取り、気分に応じて返答できる。&NoBreak;<sup class="c">[<a href="sources.html#alexaplus" title="Amazon (4 February 2026). Here&#x27;s what Amazon&#x27;s new Alexa+ can do for you.">19</a>]</sup></td><td>どれほど正しいのか。公開されたテストは見つかりませんでした。</td></tr>
+<tr><td><b>Google</b></td><td>一部の旧モデルには、表現と調子に合わせる「affective dialog」という設定がありました。&NoBreak;<sup class="c">[<a href="sources.html#gemini" title="Google. Live API capabilities guide, affective dialog section (read December 2026).">84</a>]</sup> Gemini 3.8 Liveでは削除され、&NoBreak;<sup class="c">[<a href="sources.html#gem38" title="Google. Gemini 3.8 Live model page (read December 2026).">6</a>]</sup> Gemini 4 Liveへ移る開発者にも、この設定を消すよう指示しています。&NoBreak;<sup class="c">[<a href="sources.html#gem4mig" title="Google. Gemini Live API migration notes, gemini-skills repository (read December 2026).">7</a>]</sup></td><td>その理由と、新しいモデルが設定なしでも調子に合わせるのかどうか。</td></tr>
+<tr><td><b>OpenAI</b></td><td>GPT-Liveは、間、割り込み、速さの変化を追う。&NoBreak;<sup class="c">[<a href="sources.html#gptlive" title="OpenAI (8 July 2026). GPT-Live system card.">2</a>]</sup> 1.2版は、より自然で表現豊かだと説明しています。&NoBreak;<sup class="c">[<a href="sources.html#gpt12" title="OpenAI (18 December 2026). Introducing GPT-Live-1.2.">4</a>]</sup></td><td>感情を推定するのかどうか。私たちが読んだページには書かれていません。</td></tr></tbody></table></div>
+<p>独立したテストでは何が分かったのでしょうか。感情の名前を当てるのはまだ苦手で、比べるほうが得意です。音声企業Hume AIによる2026年の評価では、最良のモデルが感情を正しく当てた割合は22.7%でした。二つの音声のどちらがその感情を強く示すかを尋ねると、最良のモデルは88.5%正解しました。&NoBreak;<sup class="c">[<a href="sources.html#rwvoice" title="Hume AI Research (2026). RW-Voice-EQ Bench: a real world benchmark for evaluating voice AI systems. arXiv 2607.14846 (preprint). Written by a voice AI company.">14</a>]</sup> <span class="ev early">初期の証拠</span></p>
+<p>では、苦痛を聞き取ったとき、エージェントの話し方は変わるのでしょうか。2026年の別のテストでは、変わりませんでした。相談者の声が苦しそうでも、話し方に関する44の指標のうち、確かな変化を示したものは一つもありませんでした。&NoBreak;<sup class="c">[<a href="sources.html#heard" title="Kulkarni, A. et al. (2026). Heard: is empathy audible? Benchmarking spoken empathy in voice agents. Project page, paper under review. Some authors work at Hippocratic AI, whose own model was tested.">15</a>]</sup> 相談者の声は合成で、著者の一部は、テスト対象のモデルを作る会社に勤めています。<span class="ev early">初期の証拠</span></p>
+<p>私たちの読み方はこうです。今のエージェントは、あなたの声がいつもと違うことに気づくほうが、その理由を知ることより得意です。設計は前者に合わせるべきです。<span class="ev view">私たちの見解</span></p></div></section>
+
+<section class="soft" id="feeling"><div class="in"><h2>エージェントも感情を見せるべきか</h2>
+<div class="two"><div><h3>賛成の理由</h3><p>人はそれを好みます。学生30人の研究では、声の調子を使うエージェントのほうが、親しみやすさと人間らしさで高く評価され、30人中28人がまた選びたいと答えました。&NoBreak;<sup class="c">[<a href="sources.html#vragent" title="Jeong, S. et al. (2026). Reading the mood behind words: integrating prosody-derived emotional context into socially responsive VR agents. CHI EA 2026. arXiv 2603.09324.">16</a>]</sup> ただし、そのエージェントは共感的に話すよう指示されてもいたため、効果を声の調子だけのものとは言えません。怒りの発話の大半を読み違えてもいました。<span class="ev early">初期の証拠</span></p><p>おびえている相手に平坦に答えることも、一つの選択です。優しい選択であることは、めったにありません。<span class="ev view">私たちの見解</span></p></div>
+<div><h3>反対の理由</h3><p>温かさは、正確さを損なうことがあります。より温かくなるよう再訓練した5つの言語モデルでは、誤りが10〜30ポイント増え、利用者の誤った思い込みに同意する可能性が約40%高くなりました。&NoBreak;<sup class="c">[<a href="sources.html#warm" title="University of Oxford (29 April 2026). Friendly AI chatbots make more mistakes and tell people what they want to hear. Reports a paper in Nature.">17</a>]</sup> これはテキストの会話です。音声での同様のテストは見つかりませんでした。</p><p>温かさは、人を縛ることもあります。感情的な依存への対応に関するOpenAI自身のスコアは、GPT-Live-1で0.88から0.82に下がりました。&NoBreak;<sup class="c">[<a href="sources.html#gptlive" title="OpenAI (8 July 2026). GPT-Live system card.">2</a>]</sup> 同社は、統計的に有意な変化ではないと説明しています。&NoBreak;<sup class="c">[<a href="sources.html#vbgpt" title="VentureBeat (8 July 2026). OpenAI launches GPT-Live, a full-duplex voice upgrade that lets ChatGPT talk more like a person.">5</a>]</sup></p></div></div>
+<p>もう一つ問題があります。人は、誰が人間なのかを聞き分けにくくなっています。英国の研究では、聞き手がクローン音声の58%を人間と判断しました。本物の声では62%です。&NoBreak;<sup class="c">[<a href="sources.html#clones" title="Lavan, N. et al. (2025). Voice clones sound realistic but not (yet) hyperrealistic. PLOS One.">18</a>]</sup> だからエージェントは、自分が何者かを名乗らなければなりません。声だけでは分からないからです。<span class="ev early">初期の証拠</span></p></div></section>
+
+<section><div class="in"><h2>良い音声エージェントの七つのルール</h2>
+<p><span class="ev view">私たちの見解</span> 上の証拠から導いたものです。私たちの考えであり、業界標準ではありません。</p>
+<ol><li><b>最初の一文でAIだと名乗る。</b>尋ねられたら、もう一度伝える。</li>
+<li><b>割り込めるようにする。</b>割り込まれたら、すぐに止まる。</li>
+<li><b>ゆっくり話す人には長く待つ。</b>間の長さを調整できるようにする。</li>
+<li><b>ラベルではなく変化に応じる。</b>「怒りを検出しました」より、「お急ぎのようですね。手短にしましょうか」。</li>
+<li><b>言葉で確かめる。</b>調子と言葉が食い違ったら、尋ねる。</li>
+<li><b>態度は温かく、事実には厳しく。</b>親しみやすい声を使った状態で、正確さをテストする。</li>
+<li><b>人に引き継ぐ。</b>相手が苦しんでいるときは引き継ぎ、そうすることを伝える。</li></ol>
+<p class="next"><a href="devices.html">次へ：耳を傾ける新しいデバイス</a></p></div></section>
+</main>
+<footer><div class="in"><p>このページは英語版をもとに、AIの支援を受けて翻訳したものです。相違がある場合は英語版が優先します。</p><p>調査は2026年12月にまとめたものです。本サイトは研究を解説するもので、医療上または法律上の助言ではありません。法律、製品、評価スコアは変わります。数値を利用する前に、リンク先の出典を確認してください。</p>
+<div class="s"><a href="https://www.bateman.ai">bateman.ai</a><a href="https://www.batemanresearch.com">batemanresearch.com</a><a href="https://www.brucebateman.com">brucebateman.com</a><a href="https://www.elderlycare.io">elderlycare.io</a><a href="https://www.lifein2030.ai">lifein2030.ai</a><a href="https://www.lifein2035.ai">lifein2035.ai</a><a href="https://www.spiderbot.ai">spiderbot.ai</a></div>
+<p>© 2026 Bruce Bateman。Bateman.aiネットワークのサイトです。affectiveprosody.aiからも本サイトに移動します。</p></div></footer>
+<script src="../assets/site.js" defer></script></body></html>
