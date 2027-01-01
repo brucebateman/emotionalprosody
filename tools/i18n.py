@@ -12,7 +12,7 @@ L = {
   seen=dict(text="We opened the text.", abstract="We opened the abstract or official record, not the full paper.", summary="Secondary source: a publisher, press or law-firm summary."),
   groups={}, note="",
   foot="Research compiled December 2026. This site explains research. It is not medical or legal advice. Laws, products and benchmark scores change, so check the linked source before you rely on a figure.",
-  copy="© 2026 Bruce Bateman. Part of the Bateman.ai network. affectiveprosody.ai points here."),
+  copy="© 2027 Bruce Bateman. Part of the Bateman.ai network. affectiveprosody.ai points here."),
 "zh": dict(tag="zh-Hant", dir="zh", name="繁體中文", skip="跳到主要內容", nav="主選單", langs="語言",
   fonts="family=Fraunces:opsz,wght@9..144,500..700&amp;family=Noto+Serif+TC:wght@600;700",
   ev=dict(solid="證據充分", debated="仍有爭議", early="初步證據", view="我們的觀點"),
@@ -21,7 +21,7 @@ L = {
   groups={"Voice agents and devices":"語音代理與裝置","Foundations":"基礎研究","Cultures and languages":"文化與語言","Brain and lifespan":"大腦與生命歷程","Health":"健康","Machines":"機器的聽覺","Uses":"應用","Law and regulators":"法律與主管機關"},
   note="本頁由英文版翻譯而成，翻譯過程使用 AI 輔助。如有出入，以英文版為準。",
   foot="研究整理於 2026 年 12 月。本站說明研究成果，不構成醫療或法律建議。法律、產品與評測分數都會改變，引用任何數字前，請先查看所連結的來源。",
-  copy="© 2026 Bruce Bateman。Bateman.ai 網站群之一。affectiveprosody.ai 會轉到本站。"),
+  copy="© 2027 Bruce Bateman。Bateman.ai 網站群之一。affectiveprosody.ai 會轉到本站。"),
 "ja": dict(tag="ja", dir="ja", name="日本語", skip="本文へ移動", nav="メインメニュー", langs="言語",
   fonts="family=Fraunces:opsz,wght@9..144,500..700&amp;family=Noto+Serif+JP:wght@600;700",
   ev=dict(solid="確かな証拠", debated="議論あり", early="初期の証拠", view="私たちの見解"),
@@ -30,7 +30,7 @@ L = {
   groups={"Voice agents and devices":"音声エージェントとデバイス","Foundations":"基礎研究","Cultures and languages":"文化と言語","Brain and lifespan":"脳と生涯発達","Health":"健康","Machines":"機械","Uses":"活用","Law and regulators":"法律と規制当局"},
   note="このページは英語版をもとに、AIの支援を受けて翻訳したものです。相違がある場合は英語版が優先します。",
   foot="調査は2026年12月にまとめたものです。本サイトは研究を解説するもので、医療上または法律上の助言ではありません。法律、製品、評価スコアは変わります。数値を利用する前に、リンク先の出典を確認してください。",
-  copy="© 2026 Bruce Bateman。Bateman.aiネットワークのサイトです。affectiveprosody.aiからも本サイトに移動します。"),
+  copy="© 2027 Bruce Bateman。Bateman.aiネットワークのサイトです。affectiveprosody.aiからも本サイトに移動します。"),
 }
 # Translated "used for" notes on the sources page: key: (zh, ja)
 WHY = {
